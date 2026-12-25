@@ -1,18 +1,32 @@
-# FPGA Image Processing — Phase 1 (MATLAB Prototype)
+<div align="center">
+  <img src="docs/banner.svg" alt="FPGA Image Processing — Phase 1 (MATLAB)" width="100%" />
+  <br/><br/>
+  [![License](https://img.shields.io/badge/License-MIT-6366F1?style=for-the-badge)](LICENSE)
+  <p><strong>English</strong> | <a href="README.fa.md">نسخه فارسی</a></p>
+</div>
 
-[![License](https://img.shields.io/badge/License-MIT-blue)](LICENSE)
-
-**English** | [نسخه فارسی (`README.fa.md`)](README.fa.md)
+---
 
 ## Overview
 
-Pre-RTL MATLAB algorithm prototyping scripts (`matlabImg.m`, `mat.m`) and salt-and-pepper noise test image (`noisy_salt_pepper.png`) for FPGA image-processing evaluation.
+Pre-RTL algorithm verification and reference image generation in **MATLAB** prior to hardware synthesis on FPGA.
 
-**Technologies:** MATLAB, Image Processing
+## Files Included
 
-![Noisy Salt & Pepper Input](noisy_salt_pepper.png)
+| File | Description |
+| --- | --- |
+| `matlabImg.m` | Phase 1 image-processing prototype script |
+| `mat.m` | Supporting MATLAB matrix/image evaluation script |
+| `noisy_salt_pepper.png` | Reference salt-and-pepper corrupted test image |
 
-## Author
+## Reference Test Image
 
-**MohammadSadegh Ghasemi** — Isfahan University of Technology (IUT)  
-GitHub: [`@mohammas3983`](https://github.com/mohammas3983)
+![Noisy Salt and Pepper Image](noisy_salt_pepper.png)
+
+
+---
+
+<div align="center">
+  <strong>MohammadSadegh Ghasemi</strong> — Isfahan University of Technology (IUT)<br/>
+  GitHub: <a href="https://github.com/mohammas3983">@mohammas3983</a>
+</div>
