@@ -3,9 +3,9 @@
 <div align="center">
   <img src="docs/banner.svg" alt="فاز اول پردازش تصویر روی FPGA (پیش‌نمونه MATLAB)" width="100%" />
   <br/><br/>
-  [![Files](https://img.shields.io/badge/Files-6-34d399?style=for-the-badge)](#فهرست-کامل-فایل‌ها)
-  [![HDL](https://img.shields.io/badge/HDL-0-a78bfa?style=for-the-badge)](#مرجع-ماژول‌های-rtl)
-  [![License](https://img.shields.io/badge/License-MIT-6366f1?style=for-the-badge)](LICENSE)
+  <a href="#فهرست-کامل-فایل‌ها"><img alt="Files" src="https://img.shields.io/badge/Files-6-34d399?style=for-the-badge" /></a>
+  <a href="#مرجع-ماژول‌های-rtl"><img alt="HDL" src="https://img.shields.io/badge/HDL-0-a78bfa?style=for-the-badge" /></a>
+  <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/License-MIT-6366f1?style=for-the-badge" /></a>
   <p><strong>فارسی</strong> | <a href="README.md">English Documentation (مستندات کامل)</a></p>
 
 </div>
